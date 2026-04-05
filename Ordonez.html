@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#4b2e2e;">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">J-Brew</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-3 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item">
+          <a class="btn text-white" style="background-color:#a9745d;" href="#order">Order Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="d-flex align-items-center min-vh-90 position-relative" id="home"
+         style="background: url('bg.png') center center/cover no-repeat;">
+  
+  
+  <div class="position-absolute w-100 h-100" style="background-color: rgba(0,0,0,0.4); top:0; left:0;"></div>
+
+  <div class="container position-relative text-white">
+    <div class="row align-items-center">
+
+    
+      <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+        <h1 class="display-3 fw-bold">Best Coffee<br>Make your day great<br>with our coffee!</h1>
+        <p class="mt-4" style="max-width:550px;">
+          Welcome to our coffee shop where we serve freshly brewed coffee made from premium beans. Enjoy every sip and brighten your day.
+        </p>
+        <div class="mt-4 d-flex gap-3 justify-content-center justify-content-lg-start">
+          <a href="#order" class="btn text-white px-4 py-2" style="background-color:#a9745d;">Order Now</a>
+          <a href="#about" class="btn btn-outline-light px-4 py-2">About Us</a>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="OIP__17_-removebg-preview.png" class="img-fluid w-99 rounded shadow" alt="Coffee Cup">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="py-5 position-relative text-center" id="about"
+         style="background: url() center center/cover no-repeat; min-height: 50vh;">
+
+  
+  <!-- Overlay -->
+  <div class="position-absolute w-100 h-100" style="background-color: rgba(169,116,93,0.7); top:0; left:0;"></div>
+
+  <div class="container position-relative text-center text-white">
+    <h2 class="fw-bold mb-4" style="color:#4b2e2e;">About Our Coffee</h2>
+    <p class="mx-auto" style="max-width:600px; font-size:1.1rem; line-height:1.6; color:#5a3d3d;">
+      Our coffee is carefully selected from the finest farms and roasted to perfection. 
+      We believe that every cup tells a story of passion, quality, and dedication.
+    </p>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section class="py-5" style="background-color:#fdf6f0;" id="menu">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4" style="color:#4b2e2e;">Our Menu</h2>
+    <div class="row g-4">
+      
+      <!-- Espresso -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0" style="background-color:#fff2e6;">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#4b2e2e;">Espresso</h5>
+            <img src="Espresso.jpg" class="img-fluid rounded my-3" alt="Espresso">
+            <p class="card-text text-secondary">Strong and bold flavor.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Cappuccino -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0" style="background-color:#fff2e6;">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#4b2e2e;">Cappuccino</h5>
+            <img src="Cappuccino.jpg" class="img-fluid rounded my-3" alt="Cappuccino">
+            <p class="card-text text-secondary">Smooth with creamy foam.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Latte -->
+      <div class="col-md-4">
+        <div class="card shadow-sm border-0" style="background-color:#fff2e6;">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#4b2e2e;">Latte</h5>
+            <img src="Latte.jpg" class="img-fluid rounded my-3" alt="Latte">
+            <p class="card-text text-secondary">Rich espresso with steamed milk.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Order Section -->
+<section class="py-5 bg-white" id="order">
+  <div class="container">
+    <h2 class="fw-bold mb-4 text-center" style="color:#4b2e2e;">Place Your Order</h2>
+    <p class="text-center text-secondary mb-5" style="max-width:700px; margin:auto;">
+      Fill out the form below to place your coffee order. We'll prepare your favorite drinks with care!
+    </p>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form>
+          <!-- Name -->
+          <div class="mb-3">
+            <label for="name" class="form-label fw-bold" style="color:#4b2e2e;">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label for="email" class="form-label fw-bold" style="color:#4b2e2e;">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <!-- Phone -->
+          <div class="mb-3">
+            <label for="phone" class="form-label fw-bold" style="color:#4b2e2e;">Phone</label>
+            <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+          </div>
+
+          <!-- Menu Selection -->
+          <div class="mb-3">
+            <label for="menuItem" class="form-label fw-bold" style="color:#4b2e2e;">Select Coffee</label>
+            <select class="form-select" id="menuItem" required>
+              <option selected disabled>Choose a coffee</option>
+              <option value="Espresso">Espresso</option>
+              <option value="Cappuccino">Cappuccino</option>
+              <option value="Latte">Latte</option>
+            </select>
+          </div>
+
+          <!-- Quantity -->
+          <div class="mb-3">
+            <label for="quantity" class="form-label fw-bold" style="color:#4b2e2e;">Quantity</label>
+            <input type="number" class="form-control" id="quantity" placeholder="Enter quantity" min="1" value="1" required>
+          </div>
+
+          <!-- Special Requests -->
+          <div class="mb-3">
+            <label for="requests" class="form-label fw-bold" style="color:#4b2e2e;">Special Requests</label>
+            <textarea class="form-control" id="requests" rows="3" placeholder="Any special instructions?"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center">
+            <button type="submit" class="btn text-white px-5 py-2" style="background-color:#a9745d;">Place Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-white text-center" style="background-color:#4b2e2e;" id="contact">
+  <div class="container">
+    <p class="mb-0">© 2026 CoffeeBrand | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
